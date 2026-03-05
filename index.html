@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Library</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Online Library System</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="borrow.html">Borrow Books</a>
+</nav>
+</header>
+
+<section class="container">
+
+<h2>Student Login</h2>
+
+<form onsubmit="return loginUser()">
+
+<label>Registration Number</label>
+<input type="text" id="regno" required>
+
+<label>Password</label>
+<input type="password" id="password" required>
+
+<button type="submit">Login</button>
+
+</form>
+
+<p id="message"></p>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

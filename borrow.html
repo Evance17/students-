@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Borrow Books</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="checkLogin()">
+
+<header>
+<h1>Online Library System</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="borrow.html">Borrow Books</a>
+</nav>
+</header>
+
+<section class="container">
+
+<h2>Borrow Books</h2>
+
+<ul>
+<li>Introduction to Programming <button onclick="borrowBook('Programming Book')">Borrow</button></li>
+<li>Database Systems <button onclick="borrowBook('Database Book')">Borrow</button></li>
+<li>Web Development <button onclick="borrowBook('Web Development Book')">Borrow</button></li>
+</ul>
+
+<p id="borrowMessage"></p>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
